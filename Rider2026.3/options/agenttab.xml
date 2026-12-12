@@ -1,5 +1,6 @@
 <application>
   <component name="AgentTabSettings">
-    <option name="command" value="claude-bwrap" />
+    <option name="agentType" value="CODEX" />
+    <option name="command" value="codex-bwrap" />
   </component>
 </application>

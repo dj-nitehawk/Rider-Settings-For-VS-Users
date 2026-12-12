@@ -1,6 +1,5 @@
 Git4Idea|Version Controls
 Rider UI Theme Pack|null
-com.intellij.air|AI-Powered
 com.intellij.bookmarks|null
 com.intellij.cidr.debugger|null
 com.intellij.cidr.parallelStacks|null
@@ -44,7 +43,6 @@ com.jetbrains.rider.plugins.dotnetwatch|null
 com.jetbrains.xaml.previewer|null
 intellij.execution.multilaunch|IDE Settings
 intellij.java.aetherDependencyResolver.plugin|Build Tools
-me.rafaelldi.aspire|null
 org.editorconfig.editorconfigjetbrains|IDE Settings
 org.intellij.plugins.markdown|Languages
 org.jetbrains.plugins.github|Version Controls

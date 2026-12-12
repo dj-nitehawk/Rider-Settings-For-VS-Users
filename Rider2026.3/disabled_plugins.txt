@@ -82,6 +82,7 @@ idea.plugin.protoeditor
 intellij.debuggerMcp
 intellij.git.commit.modal
 intellij.grid.plugin
+intellij.java.aetherDependencyResolver.plugin
 intellij.javascript.eslint
 intellij.nextjs
 intellij.platform.ijent.bundledBinaries

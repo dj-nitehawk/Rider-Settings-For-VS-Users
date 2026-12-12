@@ -1,7 +1,7 @@
 <application>
   <component name="FindUsagesSettings">
-    <option name="customScope" value="File 'HttpResponseExtensions.cs'" />
-    <option name="defaultScopeName" value="File 'HttpResponseExtensions.cs'" />
-    <option name="SEARCH_SCOPE" value="File 'HttpResponseExtensions.cs'" />
+    <option name="customScope" value="File '…/templates/integrated/Source/Tests/FakeSesClient.cs'" />
+    <option name="defaultScopeName" value="File '…/templates/integrated/Source/Tests/FakeSesClient.cs'" />
+    <option name="SEARCH_SCOPE" value="File '…/templates/integrated/Source/Tests/FakeSesClient.cs'" />
   </component>
 </application>
