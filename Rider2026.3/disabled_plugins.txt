@@ -16,6 +16,7 @@ com.dmarcotte.handlebars
 com.github.copilot
 com.intellij.air
 com.intellij.azureDevops
+com.intellij.chromeConnect
 com.intellij.cmake
 com.intellij.css
 com.intellij.database
@@ -28,6 +29,7 @@ com.intellij.ja
 com.intellij.ko
 com.intellij.kubernetes
 com.intellij.mcpServer
+com.intellij.mermaid
 com.intellij.ml.llm
 com.intellij.platform.acp
 com.intellij.plugins.dependencyAnalysis
